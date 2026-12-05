@@ -18,7 +18,7 @@ export const demand: DemandData = {
     'Detalhes do diálogo com o demandante, o contexto no IFSP Câmpus Guarulhos e a síntese das atividades assumidas pelo grupo HorizonTec.',
 
   demandant: {
-    name: 'Prof. Thiago Barcelos',
+    name: 'Prof. Thiago Schumacher Barcelos',
     role: 'Professor',
     institution: 'IFSP — Câmpus Guarulhos',
     context:
@@ -31,10 +31,11 @@ export const demand: DemandData = {
   },
 
   interviewVideo: {
-    title: 'Entrevista com o demandante — Prof. Thiago Barcelos',
+    title: 'Entrevista com o demandante — Prof. Thiago Schumacher Barcelos',
     description:
-      'Registro em vídeo da conversa em que o professor Thiago Barcelos apresenta o contexto da demanda e o papel esperado dos monitores nos eventos.',
-    localFile: undefined,
+      'Conversa em vídeo com o professor Thiago Barcelos e integrantes do HorizonTec apresentando o contexto da demanda e o papel dos monitores no CONICT e na EXATECCA.',
+    localFile: './videos/entrevista-demandante.mp4',
+    poster: './videos/posters/entrevista-demandante.jpg',
     embedUrl: undefined,
     placeholderLabel: 'Vídeo da entrevista com o demandante — a adicionar',
   },

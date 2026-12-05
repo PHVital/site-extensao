@@ -1,4 +1,4 @@
-import { ArrowLeft, CalendarCheck, Film, Megaphone, MessageSquareQuote, Monitor, Users } from 'lucide-react'
+import { ArrowLeft, CalendarCheck, Megaphone, Monitor, Users } from 'lucide-react'
 import { Button } from '../components/Button'
 import { HorizonArcs } from '../components/HorizonArcs'
 import { PageLayout } from '../components/PageLayout'
@@ -41,8 +41,6 @@ const summaryCards = [
  * 4. Espaço para vídeos adicionais e depoimentos
  */
 export function AcoesPage() {
-  const hasExtras = actionVideos.length > 0 || testimonials.length > 0
-
   return (
     <PageLayout currentPage="acoes">
       {/* Hero da Página de Ações */}
@@ -122,87 +120,48 @@ export function AcoesPage() {
       {/* Galeria completa com filtros e Lightbox */}
       <Gallery />
 
-      {/* Vídeos complementares e Depoimentos */}
-      <section id="depoimentos" aria-labelledby="titulo-extras" className="section-y bg-surface">
+      {/* Vídeos das ações e Depoimentos */}
+      <section id="videos-acoes" aria-labelledby="titulo-extras" className="section-y bg-surface">
         <div className="container-page">
           <SectionHeading
             id="titulo-extras"
-            eyebrow="Registros complementares"
-            title="Vídeos das ações e depoimentos."
-            description="Espaço dedicado a relatos de participantes, organizadores e registros audiovisuais das atividades realizadas."
+            eyebrow="Registros audiovisuais"
+            title="Vídeos das ações no 17º CONICT."
+            description="Registros em vídeo de apresentações e sessões acompanhadas pela monitoria do HorizonTec no IFSP Câmpus Guarulhos."
           />
 
-          {hasExtras ? (
-            <div className="mt-12 space-y-12">
-              {actionVideos.length > 0 && (
-                <div className="grid gap-8 lg:grid-cols-2">
-                  {actionVideos.map((vid) => (
-                    <VideoPlayer
-                      key={vid.id}
-                      title={vid.title}
-                      description={vid.description}
-                      localFile={vid.localFile}
-                      embedUrl={vid.embedUrl}
-                    />
-                  ))}
-                </div>
-              )}
+          <div className="mt-12 space-y-12">
+            {actionVideos.length > 0 && (
+              <div className="grid gap-8 lg:grid-cols-2">
+                {actionVideos.map((vid) => (
+                  <VideoPlayer
+                    key={vid.id}
+                    title={vid.title}
+                    description={vid.description}
+                    localFile={vid.localFile}
+                    embedUrl={vid.embedUrl}
+                    poster={vid.poster}
+                  />
+                ))}
+              </div>
+            )}
 
-              {testimonials.length > 0 && (
-                <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                  {testimonials.map((item, i) => (
-                    <Reveal as="li" key={item.id} delay={i * 80}>
-                      <blockquote className="flex h-full flex-col justify-between rounded-2xl border border-line bg-white p-7 shadow-card">
-                        <p className="text-base leading-relaxed text-ink">“{item.quote}”</p>
-                        <footer className="mt-6 border-t border-line pt-4">
-                          <p className="font-display text-sm font-bold text-navy-900">{item.author}</p>
-                          <p className="text-xs text-muted">{item.role}</p>
-                        </footer>
-                      </blockquote>
-                    </Reveal>
-                  ))}
-                </ul>
-              )}
-            </div>
-          ) : (
-            <div className="mt-10 grid gap-6 md:grid-cols-2">
-              <Reveal>
-                <div className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-brand-600/35 bg-white p-7">
-                  <div>
-                    <span className="mb-4 grid size-11 place-items-center rounded-xl bg-brand-600/10 text-brand-600">
-                      <Film className="size-5" aria-hidden="true" />
-                    </span>
-                    <h3 className="text-h3 text-navy-900">Vídeos das ações</h3>
-                    <p className="mt-2 text-sm text-muted">
-                      Caso o grupo inclua gravações curtas dos eventos ou bastidores, basta cadastrá-las em{' '}
-                      <code className="rounded bg-surface px-1.5 py-0.5 font-mono text-xs text-navy-900">
-                        src/data/events.ts
-                      </code>{' '}
-                      (lista <code className="font-mono text-xs">actionVideos</code>).
-                    </p>
-                  </div>
-                </div>
-              </Reveal>
-
-              <Reveal delay={90}>
-                <div className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-brand-600/35 bg-white p-7">
-                  <div>
-                    <span className="mb-4 grid size-11 place-items-center rounded-xl bg-brand-600/10 text-brand-600">
-                      <MessageSquareQuote className="size-5" aria-hidden="true" />
-                    </span>
-                    <h3 className="text-h3 text-navy-900">Depoimentos</h3>
-                    <p className="mt-2 text-sm text-muted">
-                      Relatos reais do demandante, apresentadores ou colegas podem ser adicionados em{' '}
-                      <code className="rounded bg-surface px-1.5 py-0.5 font-mono text-xs text-navy-900">
-                        src/data/events.ts
-                      </code>{' '}
-                      (lista <code className="font-mono text-xs">testimonials</code>).
-                    </p>
-                  </div>
-                </div>
-              </Reveal>
-            </div>
-          )}
+            {testimonials.length > 0 && (
+              <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {testimonials.map((item, i) => (
+                  <Reveal as="li" key={item.id} delay={i * 80}>
+                    <blockquote className="flex h-full flex-col justify-between rounded-2xl border border-line bg-white p-7 shadow-card">
+                      <p className="text-base leading-relaxed text-ink">“{item.quote}”</p>
+                      <footer className="mt-6 border-t border-line pt-4">
+                        <p className="font-display text-sm font-bold text-navy-900">{item.author}</p>
+                        <p className="text-xs text-muted">{item.role}</p>
+                      </footer>
+                    </blockquote>
+                  </Reveal>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
       </section>
 

@@ -131,10 +131,58 @@ export const actions: EventItem[] = [
 export const events = actions
 
 /**
- * Vídeos complementares das ações (opcional).
- * Se gravarem vídeos curtos dos bastidores ou apresentações, adicionem aqui.
+ * Vídeos das ações realizadas no 17º CONICT (IFSP Câmpus Guarulhos).
  */
-export const actionVideos: ActionVideoItem[] = []
+export const actionVideos: ActionVideoItem[] = [
+  {
+    id: 'video-sistema-vigia',
+    title: 'Sistema VIGIA (Python + PyQt) — Monitoria em Sala',
+    description:
+      'Apresentação de painel visual em Python para monitoramento de zona de perigo industrial acompanhada pela monitoria no 17º CONICT.',
+    localFile: './videos/conict-sistema-vigia.mp4',
+    poster: './videos/posters/conict-sistema-vigia.jpg',
+  },
+  {
+    id: 'video-ligas-cobre',
+    title: 'Pesquisa sobre Ligas de Cobre (SAE 620 e TM 23)',
+    description:
+      'Apresentação em dupla sobre comportamento tribológico de ligas metálicas na sessão presencial acompanhada pelo HorizonTec.',
+    localFile: './videos/conict-ligas-cobre.mp4',
+    poster: './videos/posters/conict-ligas-cobre.jpg',
+  },
+  {
+    id: 'video-monitoria-extensao',
+    title: 'Framework de Projetos de Pesquisa, Ensino e Extensão',
+    description:
+      'Registro da apresentação acompanhada na mesa de controle da monitoria com visualização simultânea dos slides e sala.',
+    localFile: './videos/conict-monitoria-extensao.mp4',
+    poster: './videos/posters/conict-monitoria-extensao.jpg',
+  },
+  {
+    id: 'video-estrelas-gaia',
+    title: 'Astrofísica e Random Forest (Espectros Gaia DR3)',
+    description:
+      'Apresentação sobre inferência de temperatura efetiva de estrelas O e B acompanhada durante as sessões do 17º CONICT.',
+    localFile: './videos/conict-estrelas-gaia.mp4',
+    poster: './videos/posters/conict-estrelas-gaia.jpg',
+  },
+  {
+    id: 'video-sala-g32-bigtech',
+    title: 'Educação Política e Plataformas Digitais — Sala G-32',
+    description:
+      'Comunicação oral sobre plataformas digitais e juventude acompanhada pela monitora na mesa de controle da sala G-32.',
+    localFile: './videos/conict-sala-g32-bigtech.mp4',
+    poster: './videos/posters/conict-sala-g32-bigtech.jpg',
+  },
+  {
+    id: 'video-sustentabilidade-agua',
+    title: 'Sustentabilidade e Redução do Desperdício de Água',
+    description:
+      'Apresentação técnica no 17º CONICT com apoio da monitoria de sala no controle de tempo, áudio e projeção.',
+    localFile: './videos/conict-sustentabilidade-agua.mp4',
+    poster: './videos/posters/conict-sustentabilidade-agua.jpg',
+  },
+]
 
 /**
  * Depoimentos reais de participantes, palestrantes ou do demandante (opcional).

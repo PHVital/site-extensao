@@ -72,6 +72,8 @@ export interface InterviewVideo {
   localFile?: string
   /** URL de incorporação (embed) do YouTube ou Google Drive, se hospedado externamente. */
   embedUrl?: string
+  /** Imagem de capa (poster) exibida antes de dar play. */
+  poster?: string
   placeholderLabel: string
 }
 
@@ -108,6 +110,7 @@ export interface ActionVideoItem {
   description: string
   localFile?: string
   embedUrl?: string
+  poster?: string
 }
 
 export interface TestimonialItem {

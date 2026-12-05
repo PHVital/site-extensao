@@ -6,6 +6,7 @@ interface VideoPlayerProps {
   description?: string
   localFile?: string
   embedUrl?: string
+  poster?: string
   placeholderLabel?: string
 }
 
@@ -20,6 +21,7 @@ export function VideoPlayer({
   description,
   localFile,
   embedUrl,
+  poster,
   placeholderLabel = 'Vídeo da entrevista com o demandante — a adicionar',
 }: VideoPlayerProps) {
   return (
@@ -30,6 +32,7 @@ export function VideoPlayer({
             controls
             playsInline
             preload="metadata"
+            poster={poster}
             aria-label={title}
             className="size-full bg-black object-contain"
           >

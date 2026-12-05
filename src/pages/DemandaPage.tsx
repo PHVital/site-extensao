@@ -118,6 +118,7 @@ export function DemandaPage() {
               description="Registro da conversa com o Prof. Thiago Barcelos sobre a atuação do grupo no câmpus."
               localFile={interviewVideo.localFile}
               embedUrl={interviewVideo.embedUrl}
+              poster={interviewVideo.poster}
               placeholderLabel={interviewVideo.placeholderLabel}
             />
           </Reveal>
