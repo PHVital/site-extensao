@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -32,6 +32,38 @@ jobs:
 
       - name: Build static site
         run: npm run build
+
+      - name: Publish dist to deploy branch (cPanel)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          DEPLOY_DIR="/tmp/cpanel-deploy"
+          rm -rf "${DEPLOY_DIR}"
+
+          if git ls-remote --exit-code --heads "${REMOTE}" deploy >/dev/null 2>&1; then
+            git clone --branch deploy --single-branch --depth 1 "${REMOTE}" "${DEPLOY_DIR}"
+            cd "${DEPLOY_DIR}"
+            git rm -rf . >/dev/null 2>&1 || true
+          else
+            mkdir -p "${DEPLOY_DIR}"
+            cd "${DEPLOY_DIR}"
+            git init -b deploy
+            git remote add origin "${REMOTE}"
+          fi
+
+          cp -a "${GITHUB_WORKSPACE}/dist/." .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(deploy): publish build from ${GITHUB_SHA::7}"
+            git push origin deploy
+          else
+            echo "No changes to publish to deploy branch."
+          fi
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
