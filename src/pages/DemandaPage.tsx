@@ -88,7 +88,7 @@ export function DemandaPage() {
               <MediaImage
                 src={demandantPhotoUrl}
                 alt={demandant.photo.alt}
-                aspect="aspect-[4/3] lg:aspect-[4/4]"
+                aspect="aspect-square"
                 className="rounded-3xl shadow-lift ring-1 ring-white/15"
                 placeholderLabel={demandant.photoPlaceholderLabel}
                 priority

@@ -18,12 +18,14 @@ export const team: TeamMember[] = [
     name: 'Jéssica Ferreira',
     academicId: 'Matrícula: GU3056058',
     role: 'Integrante • HorizonTec',
+    photo: { file: 'membro-jessica.jpg', alt: 'Foto de Jéssica Ferreira' },
   },
   {
     id: 'luiza-lopes',
     name: 'Luiza da Costa Ribeiro Lopes',
     academicId: 'Matrícula: GU3055205',
     role: 'Integrante • HorizonTec',
+    photo: { file: 'membro-luiza.jpg', alt: 'Foto de Luiza da Costa Ribeiro Lopes' },
   },
   {
     id: 'nicollas-melo',
@@ -36,5 +38,6 @@ export const team: TeamMember[] = [
     name: 'Pedro Henrique Vital Guimarães',
     academicId: 'Matrícula: GU305456X',
     role: 'Integrante • HorizonTec',
+    photo: { file: 'membro-pedro.jpg', alt: 'Foto de Pedro Henrique Vital Guimarães' },
   },
 ]

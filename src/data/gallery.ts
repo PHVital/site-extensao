@@ -21,13 +21,13 @@ export const gallery: GalleryItem[] = [
   {
     file: 'conict-sala-g32-apresentacao.jpg',
     category: 'conict-presencial',
-    alt: 'Apresentação na sala G-32 com monitor do HorizonTec no posto de apoio',
-    caption: '17º CONICT (Sala G-32): Apresentação oral com monitoria presencial.',
+    alt: 'Apresentação presencial com monitor do HorizonTec no posto de apoio',
+    caption: '17º CONICT: Apresentação oral com monitoria presencial.',
   },
   {
     file: 'conict-mediacao-virtual-01.jpg',
     category: 'conict-virtual',
-    alt: 'Integrante do HorizonTec com headset operando sala virtual do CONICT',
+    alt: 'Integrante do HorizonTec com headset operando sessão virtual do CONICT',
     caption: '17º CONICT (Virtual): Mediação e suporte técnico durante sessão online.',
   },
   {
@@ -39,8 +39,8 @@ export const gallery: GalleryItem[] = [
   {
     file: 'conict-sala-virtual-meet.jpg',
     category: 'conict-virtual',
-    alt: 'Tela limpa da Sala Virtual 02 no Google Meet durante apresentação técnica do CONICT',
-    caption: '17º CONICT (Sala Virtual 02): Apresentação remota e controle de presença por QR Code.',
+    alt: 'Tela do Google Meet durante apresentação técnica remota do CONICT',
+    caption: '17º CONICT (Virtual): Apresentação remota e controle de presença por QR Code.',
   },
   {
     file: 'conict-apresentacao-noite.jpg',
@@ -51,20 +51,20 @@ export const gallery: GalleryItem[] = [
   {
     file: 'conict-sala-panoramica.jpg',
     category: 'conict-presencial',
-    alt: 'Vista panorâmica da sala de apresentações durante exposição oral no CONICT',
-    caption: '17º CONICT: Registro amplo das apresentações e ouvintes na sala.',
+    alt: 'Vista panorâmica da apresentação e ouvintes no 17º CONICT',
+    caption: '17º CONICT: Registro amplo das apresentações e ouvintes.',
   },
   {
     file: 'conict-mesa-monitor-controle.jpg',
     category: 'conict-presencial',
-    alt: 'Mesa de controle com monitor exibindo slide do CONICT e ficha da sala',
-    caption: '17º CONICT: Posto da monitoria com slides e controle de sala.',
+    alt: 'Mesa de controle com monitor exibindo slide do CONICT e ficha de acompanhamento',
+    caption: '17º CONICT: Posto da monitoria com slides e controle das sessões.',
   },
   {
-    file: 'conict-lista-presenca-g56.jpg',
-    category: 'conict-presencial',
-    alt: 'Lista de presença preenchida na sala G-56 e chave da sala',
-    caption: '17º CONICT (Sala G-56): Controle de assinaturas e organização da sala.',
+    file: 'conict-lista-apresentacoes.jpg',
+    category: 'conict-virtual',
+    alt: 'Planilha impressa de programação e controle de apresentações do 17º CONICT',
+    caption: '17º CONICT: Programação impressa para controle e acompanhamento das apresentações.',
   },
   {
     file: 'conict-monitor-fotovoltaico.jpg',
@@ -87,8 +87,8 @@ export const gallery: GalleryItem[] = [
   {
     file: 'conict-mediacao-virtual-02.jpg',
     category: 'conict-virtual',
-    alt: 'Monitora acompanhando apresentação na Sala Virtual 04 do CONICT',
-    caption: '17º CONICT (Sala Virtual 04): Acompanhamento remoto de iniciação científica.',
+    alt: 'Monitora acompanhando apresentação na Sala Virtual do CONICT',
+    caption: '17º CONICT (Virtual): Acompanhamento remoto de iniciação científica.',
   },
   {
     file: 'evento-palestra-mesa.jpg',

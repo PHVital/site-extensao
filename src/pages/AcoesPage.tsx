@@ -13,7 +13,7 @@ const summaryCards = [
   {
     icon: Users,
     title: '17º CONICT — Presencial',
-    text: 'Monitoria em salas de apresentação (G-32, G-56 e auditório), organização de equipamentos, controle de tempo e listas de presença.',
+    text: 'Monitoria em apresentações presenciais, organização de equipamentos, controle de tempo e listas de presença.',
   },
   {
     icon: Monitor,

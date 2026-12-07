@@ -11,17 +11,17 @@ export const actions: EventItem[] = [
     description:
       'Atuação direta nas salas de apresentação presencial do 17º Congresso de Inovação, Ciência e Tecnologia no IFSP Câmpus Guarulhos, acompanhando sessões técnicas de diversas áreas do conhecimento.',
     date: '24 a 26 de novembro de 2026',
-    category: 'Monitoria Presencial • Salas G-32 e G-56',
-    role: 'Organização prévia da sala e equipamentos audiovisuais, recepção dos apresentadores, controle de tempo, coleta de assinaturas em lista de presença e registro fotográfico.',
+    category: 'Monitoria Presencial • Apresentações Científicas',
+    role: 'Organização prévia dos equipamentos audiovisuais, recepção dos apresentadores, controle de tempo, coleta de assinaturas em lista de presença e registro fotográfico.',
     photos: [
       {
         file: 'conict-sala-g32-apresentacao.jpg',
-        alt: 'Apresentação de trabalho com apoio de monitoria na sala G-32 do 17º CONICT',
-        caption: 'Sessão de apresentações na sala G-32 com monitor em apoio na mesa de controle.',
+        alt: 'Apresentação de trabalho com apoio de monitoria presencial no 17º CONICT',
+        caption: 'Sessão presencial de apresentações com monitor em apoio na mesa de controle.',
       },
       {
         file: 'conict-sala-plateia-cheia.jpg',
-        alt: 'Sala cheia de estudantes assistindo às comunicações científicas no 17º CONICT',
+        alt: 'Público assistindo às comunicações científicas no 17º CONICT',
         caption: 'Público acompanhando as apresentações no período noturno do 17º CONICT.',
       },
       {
@@ -35,14 +35,14 @@ export const actions: EventItem[] = [
         caption: 'Posto de monitoria com controle de slides e documentação das sessões.',
       },
       {
-        file: 'conict-lista-presenca-g56.jpg',
-        alt: 'Lista de presença assinada dos apresentadores na sala G-56',
-        caption: 'Registro das listas de presença e chaves de sala sob responsabilidade da monitoria.',
+        file: 'conict-lista-apresentacoes.jpg',
+        alt: 'Planilha impressa de controle e cronograma das apresentações acompanhadas pela monitoria',
+        caption: 'Programação e controle das apresentações sob responsabilidade da monitoria.',
       },
       {
         file: 'conict-dupla-ligas-cobre.jpg',
         alt: 'Dupla de estudantes apresentando pesquisa sobre ligas de cobre no CONICT',
-        caption: 'Apresentação de pesquisa em engenharia de materiais acompanhada na sala.',
+        caption: 'Apresentação de pesquisa em engenharia de materiais acompanhada durante a sessão.',
       },
       {
         file: 'conict-estrelas-gaia.jpg',
@@ -57,23 +57,23 @@ export const actions: EventItem[] = [
     description:
       'Mediação e suporte operacional nas salas virtuais do 17º CONICT, garantindo que apresentadores remotos conseguissem compartilhar telas, controlar o tempo e interagir com os participantes.',
     date: '24 a 26 de novembro de 2026',
-    category: 'Monitoria Remota • Salas Virtuais 02 e 04',
-    role: 'Abertura e moderação das salas no Google Meet, projeção de QR Code de presença, organização da fila de apresentações e acompanhamento pelo chat.',
+    category: 'Monitoria Remota • Google Meet',
+    role: 'Abertura e moderação das chamadas no Google Meet, projeção de QR Code de presença, organização da fila de apresentações e acompanhamento pelo chat.',
     photos: [
       {
         file: 'conict-mediacao-virtual-01.jpg',
-        alt: 'Integrante do HorizonTec com headset mediando sala virtual no computador',
+        alt: 'Integrante do HorizonTec com headset mediando apresentação virtual no computador',
         caption: 'Monitora conduzindo o acompanhamento de apresentações remotas no computador do câmpus.',
       },
       {
         file: 'conict-mediacao-virtual-02.jpg',
-        alt: 'Monitora acompanhando apresentação online na Sala Virtual 04 durante o CONICT',
-        caption: 'Acompanhamento da Sala Virtual 04 durante apresentação de trabalho de iniciação científica.',
+        alt: 'Monitora acompanhando apresentação online durante o 17º CONICT',
+        caption: 'Acompanhamento remoto durante apresentação de trabalho de iniciação científica.',
       },
       {
         file: 'conict-sala-virtual-meet.jpg',
-        alt: 'Interface da Sala Virtual 02 do Google Meet durante apresentação de caracterização mineral',
-        caption: 'Sala Virtual 02 no Google Meet: apresentação técnica, chat ativo e QR Code de presença.',
+        alt: 'Interface do Google Meet durante apresentação remota de caracterização mineral no CONICT',
+        caption: 'Sessão remota no Google Meet: apresentação técnica, chat ativo e QR Code de presença.',
       },
     ],
   },
@@ -168,9 +168,9 @@ export const actionVideos: ActionVideoItem[] = [
   },
   {
     id: 'video-sala-g32-bigtech',
-    title: 'Educação Política e Plataformas Digitais — Sala G-32',
+    title: 'Educação Política e Plataformas Digitais — 17º CONICT',
     description:
-      'Comunicação oral sobre plataformas digitais e juventude acompanhada pela monitora na mesa de controle da sala G-32.',
+      'Comunicação oral sobre plataformas digitais e juventude acompanhada pela monitora na mesa de controle.',
     localFile: './videos/conict-sala-g32-bigtech.mp4',
     poster: './videos/posters/conict-sala-g32-bigtech.jpg',
   },

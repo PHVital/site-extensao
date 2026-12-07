@@ -28,7 +28,7 @@ export function TeamCard({ member, delay = 0, className = '' }: TeamCardProps) {
           aria-hidden="true"
           className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-linear-to-r from-electric-500 to-cyan-400 transition-transform duration-500 group-hover:scale-x-100"
         />
-        <div className="relative aspect-square w-20 shrink-0 overflow-hidden rounded-xl bg-linear-to-br from-navy-900 to-brand-600 sm:aspect-[5/4] sm:w-auto">
+        <div className="relative aspect-square w-20 shrink-0 overflow-hidden rounded-xl bg-linear-to-br from-navy-900 to-brand-600 sm:aspect-square sm:w-auto">
           {src ? (
             <img
               src={src}
@@ -37,7 +37,7 @@ export function TeamCard({ member, delay = 0, className = '' }: TeamCardProps) {
               height={600}
               loading="lazy"
               decoding="async"
-              className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transform-none"
+              className="absolute inset-0 size-full object-cover object-[50%_18%] transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transform-none"
             />
           ) : (
             <div
