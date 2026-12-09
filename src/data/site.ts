@@ -31,7 +31,7 @@ export const site = {
      */
     groupPhoto: {
       file: 'foto-grupo.jpg',
-      alt: 'Integrantes do grupo HorizonTec no IFSP Câmpus Guarulhos',
+      alt: 'Integrantes do grupo HorizonTec — Anderson, Jéssica, Luiza, Nicollas e Pedro — com o demandante, Prof. Thiago Barcelos',
     } satisfies Photo,
     groupPhotoPlaceholderLabel: 'Foto do grupo HorizonTec — a adicionar (src/assets/photos/foto-grupo.jpg)',
   },
