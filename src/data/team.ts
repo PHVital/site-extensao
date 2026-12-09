@@ -2,8 +2,7 @@ import type { TeamMember } from '../types/content'
 
 /**
  * Integrantes reais do grupo HorizonTec (ECO2024 — IFSP Câmpus Guarulhos).
- * Para exibir fotos individuais no futuro, coloque o arquivo em `src/assets/photos/`
- * e adicione `photo: { file: 'nome.jpg', alt: 'Foto de ...' }`.
+ * As fotos individuais ficam em `src/assets/photos/` (`membro-*.jpg`).
  * Sem foto individual, o card apresenta as iniciais do nome.
  */
 export const team: TeamMember[] = [
@@ -12,6 +11,7 @@ export const team: TeamMember[] = [
     name: 'Anderson Carvalho Montenegro',
     academicId: 'Matrícula: GU3055078',
     role: 'Integrante • HorizonTec',
+    photo: { file: 'membro-anderson.jpg', alt: 'Foto de Anderson Carvalho Montenegro' },
   },
   {
     id: 'jessica-ferreira',
@@ -32,6 +32,7 @@ export const team: TeamMember[] = [
     name: 'Nicollas Bergo Calheiros de Melo',
     academicId: 'Matrícula: GU3054349',
     role: 'Integrante • HorizonTec',
+    photo: { file: 'membro-nicollas.jpg', alt: 'Foto de Nicollas Bergo Calheiros de Melo' },
   },
   {
     id: 'pedro-guimaraes',
